@@ -10,10 +10,10 @@
     },
     {
       "name": "Experimental test versions",
-      "version": "0.5.54",
-      "url": "https://drive.usercontent.google.com/download?id=1mXZrDaSQ1Mp8z8algTu-ykswWuwnVjXp&export=download&confirm=t",
-      "sha256": "2fba6c47b1ad05bac9c79a64315d12a3de676e5de015d1960cec9d7c87bcae69",
-      "size": 127964685
+      "version": "0.5.62",
+      "url": "https://drive.usercontent.google.com/download?id=17k2s6nXfDUyFONEi8fe3twfdHssvzGwV&export=download&confirm=t",
+      "sha256": "be5c5b96ba2a5c92b8768692b6e627b02d67c5d0a04c453acea7cd63a3982177",
+      "size": 132126307
     }
   ]
 }
