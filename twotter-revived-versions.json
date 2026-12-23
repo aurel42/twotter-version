@@ -3,10 +3,10 @@
   "lanes": [
     {
       "name": "Stable test versions",
-      "version": "0.5.54",
-      "url": "https://drive.usercontent.google.com/download?id=1mXZrDaSQ1Mp8z8algTu-ykswWuwnVjXp&export=download&confirm=t",
-      "sha256": "2fba6c47b1ad05bac9c79a64315d12a3de676e5de015d1960cec9d7c87bcae69",
-      "size": 127964685
+      "version": "0.5.78",
+      "url": "https://drive.usercontent.google.com/download?id=1vEFL9NtHuLAG71jZn3fpcJJE7255G_dH&export=download&confirm=t",
+      "sha256": "dc4b2fe338068d94570035df09359b28a6ebc9d17a30ec99ffb830dae4bf9c85",
+      "size": 189113182
     },
     {
       "name": "Experimental test versions",
